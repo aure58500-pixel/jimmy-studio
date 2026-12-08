@@ -1,6 +1,6 @@
-# Jimmy Studio V3 — installation complète
+# Jimmy Studio V4 — studio de mouvement 3D
 
-Site statique noir et blanc. Pas de Cloudflare, pas de serveur intermédiaire. Modèle original articulé préservé (18 os, 44,3 Mo). Compatible GitHub Pages et navigateurs modernes WebGL 2. Three.js 0.180.0 est chargé depuis jsDelivr (Internet nécessaire). Toutes les sources du site, le GLB et son aperçu sont fournis.
+Application web statique pour diriger un personnage 3D en langage naturel. L’interface sombre et responsive réunit la scène WebGL, le dialogue, 15 mouvements locaux, l’édition des 18 articulations et la génération NVIDIA dans un même espace de création. Le modèle original articulé est préservé (18 os, 44,3 Mo). Le site reste compatible avec GitHub Pages et les navigateurs modernes WebGL 2. Three.js 0.180.0 est chargé depuis jsDelivr.
 
 ## 1. Installer / mettre à jour sur GitHub Pages
 
@@ -54,4 +54,4 @@ La clé est envoyée uniquement à l'URL HTTPS NVIDIA intégrée. Pas de stockag
 
 15 animations locales, compositions simples, génération de poses inédites via NVIDIA, contrôle des 18 articulations, pause/arrêt, vitesse, voix, import/export JSON. Les mouvements restent limités par le squelette ; il ne s'agit pas d'une simulation physique. Les animations personnalisées peuvent être imparfaites.
 
-Vérifications V3 : tests JavaScript de routage, modes manuel/automatique, repli sur 404/429/réponse invalide/timeout, arrêt en 401/402/CORS/annulation, tests des 15 actions et intégrité du GLB. Les appels NVIDIA réels nécessitent ta clé et les autorisations de ton compte. Les tests utilisent une clé fictive et des réponses simulées.
+Vérifications V4 : tests JavaScript des 15 actions, de la validation des plans, du routage multi-modèles, des modes manuel/automatique, du repli sur 404/429/réponse invalide/timeout et de l’arrêt sur 401/402/CORS/annulation. Les appels NVIDIA réels nécessitent ta clé et les autorisations de ton compte. Les tests utilisent une clé fictive et des réponses simulées. Le GLB, le rendu WebGL et l’interface doivent être contrôlés dans un navigateur moderne après chaque modification du modèle.

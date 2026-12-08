@@ -1,9 +1,9 @@
-// JIMMY STUDIO V3 — paramètres modifiables
+// JIMMY STUDIO V4 — paramètres modifiables
 // IMPORTANT : une clé inscrite ici est PUBLIQUE si le site est publié sur GitHub Pages.
 // Ne mettre une vraie clé ici que pour une copie locale NON publiée.
 // Sur GitHub Pages : laisser la clé vide et utiliser « Connexion IA » (ou importer un JSON privé).
 export const CONFIG = {
-  NVIDIA_API_KEY: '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', // <-- facultatif, local seulement : 'nvapi-...'
+  NVIDIA_API_KEY: '', // Facultatif et local uniquement. Ne jamais publier une vraie clé.
   DEFAULT_MODE: 'auto', // 'auto' ou identifiant d'un modèle de la liste
   MODELS: {
     fast: 'nvidia/nemotron-3-nano-30b-a3b',
